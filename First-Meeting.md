@@ -11,7 +11,7 @@
 # Description
 - [x] Complete Part #1 of the project
     - Pending Soham
-- [ ] Complete Lab #4
+- [x] Complete Lab #4
 - [x] Go over Git and GitHub standard operating procedures (SOP) for
     - Branching
     - Pull Requests
