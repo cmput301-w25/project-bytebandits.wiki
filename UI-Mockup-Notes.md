@@ -1,4 +1,3 @@
-# UI Mockup
 ### 	- Mood creation view (Not Dialog/pop up but an actual page)
 		- anger, confusion, disgust, fear, happiness, sadness, shame, and surprise.
 		- Text box for reason of mood event
