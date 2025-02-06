@@ -6,7 +6,7 @@
 - [x] Tony Yang
 - [x] Zaid Al-Qadiri
 - [x] Hanss Rivera 
-- [z] Soham Limbachia
+- [x] Soham Limbachia
 
 # Description
 - Things we need for UI mockup
