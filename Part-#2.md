@@ -28,7 +28,7 @@
 - [ ] Soham Limbachia
 
 ### Description
-- [ ] Make list in description of Meeting #1 for what everyone was assigned
+- [ ] Make list in description of Meeting #2 for what everyone was assigned
 - [ ] Discuss status of Part #2 deliverables of the project
 - [ ] Decide on a date and time to submit Part #2 deliverables
   - Before the deadline, but after implementing discussed revisions
