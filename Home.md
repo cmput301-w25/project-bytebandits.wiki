@@ -1,3 +1,4 @@
+# Introduction
 Welcome to the Byte Bandits Project BitHub wiki!
 
 # Table of Contents
