@@ -1,5 +1,5 @@
-# Meeting #1
-**Wednesday, Feb 5, 2025 at 5:00PM**
+# Meeting #2
+**Wednesday, Feb 12, 2025 at 5:00PM**
 
 ### Attendance
 - [x] Michael Tran
@@ -16,7 +16,7 @@
 - [x] Discuss user stories and overall application functionality
 - [x] TA check-in
 
-# Meeting #2
+# Meeting #3
 **Wednesday, Feb 5, 2025 at 5:00PM**
 
 ### Attendance
