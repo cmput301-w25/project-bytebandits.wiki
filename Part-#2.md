@@ -39,7 +39,7 @@
   - Social Situation
 - If it is your own mood, there should be a button you can click to edit it and a button you can click to delete it
 
-#### Mood History/Timeline/Profile View
+#### Mood History
 - Shows users mood posts
 - Follower count
 - Following count
