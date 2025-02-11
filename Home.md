@@ -1,7 +1,7 @@
 Welcome to the Byte Bandits Project BitHub wiki!
 
 # Table of Contents
-- [Part #1 Deliverables](Part-1)
-- [Part #2 Deliverables](Part-2)
-- [Part #3 Deliverables](Part-3)
-- [Part #4 Deliverables](Part-4)
+- [Part #1 Deliverables](https://github.com/cmput301-w25/project-bytebandits/wiki/Part-%231)
+- [Part #2 Deliverables](https://github.com/cmput301-w25/project-bytebandits/wiki/Part-%232)
+- [Part #3 Deliverables](https://github.com/cmput301-w25/project-bytebandits/wiki/Part-%233)
+- [Part #4 Deliverables](https://github.com/cmput301-w25/project-bytebandits/wiki/Part-%234)
