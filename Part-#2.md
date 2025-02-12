@@ -100,3 +100,15 @@
   - Before the deadline, but after implementing discussed revisions
 - [ ] Complete Lab #6
 - [ ] TA check-in
+
+#### CRC Diagrams
+
+![Database CRC Diagram](https://drive.google.com/file/d/1Ub3iccAmFJbgZ_PnWPkeUISTV9cb2hyS/view?usp=drive_link)
+
+![Location CRC Diagram](https://drive.google.com/file/d/1PcE_5tBnc2WJ3Aju1tS6Aa_H5HfUgXIN/view?usp=drive_link)
+
+![MoodPost CRC Diagram](https://drive.google.com/file/d/1CveGE4OGu-pSzqsaUEQ7ZvUXQQ5enrAi/view?usp=drive_link)
+
+![Profile CRC Diagram](https://drive.google.com/file/d/1G_wa2tIJybicVtLtGNftmQcAbJ6Kvifg/view?usp=drive_link)
+
+![User CRC Diagram](https://drive.google.com/file/d/1sB8yrvOWWelxbYFkXsmvzfiGeHN9uw0M/view?usp=drive_link)
