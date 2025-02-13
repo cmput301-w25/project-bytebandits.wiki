@@ -109,3 +109,5 @@
 ![Profile CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/ProfileCRC.png)
 
 ![User CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/UserCRC.png)
+
+#### Story Board Sequences
