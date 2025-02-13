@@ -99,7 +99,7 @@
   - Before the deadline, but after implementing discussed revisions
 - [x] TA check-in
 
-#### CRC Diagrams
+### CRC Diagrams
 ![Database CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/DatabaseCRC.png)
 
 ![Location CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/LocationCRC.png)
@@ -110,6 +110,6 @@
 
 ![User CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/UserCRC.png)
 
-#### Story Board Sequences
+### Story Board Sequences
 
 ![Story Board](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/Storyboard.png)
