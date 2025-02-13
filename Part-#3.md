@@ -1,1 +1,1 @@
-Part #3
+NOTE: Show suggestions as users close to you when not following anyone.
