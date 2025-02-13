@@ -111,3 +111,5 @@
 ![User CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/UserCRC.png)
 
 #### Story Board Sequences
+
+![Story Board](https://drive.google.com/file/d/1d-eqMsJLU_m68ynAvv_Z00n7Am7UCcp0/view?usp=drive_link)
