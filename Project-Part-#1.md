@@ -1,3 +1,4 @@
+# Information
 | | |
 | ---------------------- | ------------ |
 | **Team Name**          | Byte Bandits |
