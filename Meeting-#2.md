@@ -16,7 +16,8 @@
 - [x] TA check-in
 
 # Notes
-#### Mood Creation View
+
+## Mood Creation View
 - Anger, confusion, disgust, fear, happiness, sadness, shame, and surprise
 - Text box for reason of mood event
 - Place to upload a photo for mood event
@@ -25,11 +26,11 @@
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
 
-#### Mood Post
+## Mood Post
 - Emoticon and colour related to your mood
 - Date and time
 
-#### Mood Detailed View
+## Mood Detailed View
 - All details of mood
   - Date and time
   - Word reason for mood event (no more than 20 characters or 3 words)
@@ -37,45 +38,45 @@
   - Social Situation
 - If it is your own mood, there should be a button you can click to edit it and a button you can click to delete it
 
-#### Mood History
+## Mood History
 - Shows users mood posts
 - Follower count
 - Following count
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
 
-#### Homepage
+## Homepage
 - Feed of people following
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
 
-#### Navigation Bar
+## Navigation Bar
 - Your own profile
 - Map
 - Post a mood
 - Home page
 - Search
 
-#### Header Bar
+## Header Bar
 - Notification
 - Filter button
 - Check the filters you need on the project description if needed
 
-#### Notification Page
+## Notification Page
 - Like the Instagram one
 - Shows people trying to following you
 - Show if someone accepted your follow request
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
 
-#### Map Page
+## Map Page
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
 
-#### Sign-Up Page
+## Sign-Up Page
 
-#### Login Page
+## Login Page
 
-#### Search Page
+## Search Page
 - Should have room at bottom for navigation bar
 - Should have room at top for header bar
