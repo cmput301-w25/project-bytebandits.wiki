@@ -9,4 +9,11 @@
 - [ ] Soham Limbachia
 
 # Description
-Meeting notes.
+- [x] Complete Part #1 of the project
+- [x] Complete Lab #4
+- [x] Go over Git and GitHub standard operating procedures (SOP) for
+    - Branching
+    - Pull Requests
+    - Conflicts
+    - Rebasing
+    - Merging
