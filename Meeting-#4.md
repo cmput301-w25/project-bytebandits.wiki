@@ -16,6 +16,8 @@
 
 # Notes
 
+NOTE: Show suggestions as users close to you when not following anyone.
+
 ## Branches
 These are long running branches meant for development. Will eventually be merged into the `dev` branch before merging into `main`. When creating personal work branches, prefix the branch with your initials, for example: ro/database
 - database
