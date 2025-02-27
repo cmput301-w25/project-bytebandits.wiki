@@ -1,3 +1,12 @@
+# Addressing Feedback
+
+## User Story Points
+The User Story Estimates are as follows:
+TODO
+
+## Restructured Wiki
+Restructured the wiki to comply with the TAs preferences.
+
 # CRC Diagrams
 ![Database CRC Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/CRC/DatabaseCRC.png)
 
