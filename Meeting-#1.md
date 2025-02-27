@@ -17,3 +17,5 @@
     - Conflicts
     - Rebasing
     - Merging
+
+# Notes
