@@ -12,3 +12,6 @@ The User Story Estimates are as follows:
 
 ## Restructured Wiki
 Restructured the wiki to comply with the TAs preferences.
+
+# UML Diagram
+![UML Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/UML.png)
