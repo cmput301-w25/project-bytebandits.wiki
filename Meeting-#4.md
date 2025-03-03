@@ -36,6 +36,7 @@ These are long running branches meant for development. Will eventually be merged
 
 ## UI Classes
 - StartupActivity
+    - StartupFragment
     - SignupFragment
     - LoginFragment
 - MainActivity (Header + Body + NavBar)
