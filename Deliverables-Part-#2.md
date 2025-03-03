@@ -28,5 +28,29 @@ TODO: Export photos (PNG) of the individual UI mock-up screen from Figma.
 #### Password Reset Success:
 ![Password Reset Success](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Password_Reset_-_Success.png)
 
+#### Homepage (US 05.03.01, US 05.06.01)
+![Homepage](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_US_05.03.01_US_05.06.01.png)
+
+#### Homepage Sorted (US 05.04.01)
+![Homepage Sorted](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_Sorted_US_05.04.01.png)
+
+#### Homepage Filter (US 05.05.01)
+![Homepage Filter](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_Filter_US_05.05.01.png)
+
+#### Homepage Detailed View (US 01.04.01, US 01.05.01, US 05.01.01)
+![Homepage Detailed View] (https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_Open_detailed_mood.png)
+
+#### Profile Page (US 04.01.01, US 04.04.01)
+![Profile Page](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_US_04.01.01_US_04.04.01.png)
+
+#### Profile Page Filter (US 04.03.01)
+![Profile Page Filter](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_Filter_US_04.03.01.png)
+
+#### Profile Page Sorted (US 04.02.01)
+![Profile Page Sorted](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_Sorted_US_04.02.01.png)
+
+#### Offline (US 07.01.01)
+![Offline](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Offline.png)
+
 # Storyboard Sequences
 ![Story Board](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/Storyboard.png)
