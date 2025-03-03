@@ -37,9 +37,6 @@ TODO: Export photos (PNG) of the individual UI mock-up screen from Figma.
 #### Homepage Filter (US 05.05.01)
 ![Homepage Filter](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_Filter_US_05.05.01.png)
 
-#### Homepage Detailed View (US 01.04.01, US 01.05.01, US 05.01.01)
-![Homepage Detailed View] (https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_Open_detailed_mood.png)
-
 #### Profile Page (US 04.01.01, US 04.04.01)
 ![Profile Page](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Profile_Page_US_04.01.01_US_04.04.01.png)
 
