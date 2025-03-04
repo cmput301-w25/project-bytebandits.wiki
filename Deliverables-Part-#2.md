@@ -49,5 +49,29 @@ TODO: Export photos (PNG) of the individual UI mock-up screen from Figma.
 #### Offline (US 07.01.01)
 ![Offline](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Offline.png)
 
+#### Moods
+![Moods](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Moods.png)
+
+#### Mood Detailed View (Full)
+![Mood Detailed View (Full)](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_Detailed_View_Full.png)
+
+#### Mood Detailed View (Empty)
+![Mood Detailed View (Empty)](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_Detailed_View_Empty.png)
+
+#### Homepage Open Detailed Mood (US 01.04.01, US 01.05.01, US 05.01.01)
+![Homepage Open Detailed Mood](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_Open_detailed_mood.png)
+
+#### Mood Creation Page (Empty) (US 01.01.01, US 02.01.01, US 02.02.01, US 02.03.01, US 02.04.01, US 06.01.01)
+![Mood Creation Page (Empty)](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_Creation_Page_Empty.png)
+
+#### Mood Creation Page (Full) / Edit Mood Page (US 01.05.01, US 01.06.01)
+![Mood Creation Page (Full) / Edit Mood Page](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_Creation_Page_Full.png)
+
+#### Mini Moods
+![Mini Moods](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_mini.png)
+
+#### Mood Selection View (US 01.02.01, US 01.03.01)
+![Mood Selection View](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Mood_Selection_View.png)
+
 # Storyboard Sequences
 ![Story Board](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/Storyboard.png)
