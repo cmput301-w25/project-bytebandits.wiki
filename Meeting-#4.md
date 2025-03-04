@@ -27,6 +27,7 @@ These are long running branches meant for development. Will eventually be merged
 - following
 - maps
 - start
+- mainactivity
 
 ## OOP Classes
 - Database
