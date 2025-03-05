@@ -13,3 +13,7 @@
 - [ ] TA check-in
 
 # Notes
+
+## UML Diagram Revisions
+- Change BufferedImage to Bitmap
+- Add UI classes
