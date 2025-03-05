@@ -30,6 +30,11 @@
 - HomepageFragment
 - postMoodFragment
 
+- StartupActivity
+- LoginFragment
+- SignupFragment
+- StartupFragment
+
 Emotion Enumeration:
 - Added Constructor
 - Added description string variable
