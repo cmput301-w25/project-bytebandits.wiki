@@ -29,3 +29,23 @@
 - DetailedMoodPostFragment
 - HomepageFragment
 - postMoodFragment
+
+Emotion Enumeration:
+- Added Constructor
+- Added description string variable
+- Got rid of path and BufferedImage as mood logos are svgs
+- Added variable int logoID to reference the logos
+- Added getDescription method
+- Got rid of loadImage method
+- Changed getImage to getLogo and have it return the logoID
+
+MoodPost Class:
+- changed image variable to a byte[] as BufferedImage isn't supported in android studio.
+- Added location parameter for constructor
+- Changed dateTime variable from type LocalDateTime to Date from java.util.Date so that project can be run with the current setting of min API level 24 (LocalDateTime requires API level 26)
+    - ASK IF WE CAN CHANGE THIS
+- Only have one getter and setter just for getDateTime() and setDateTime()
+- Added getter for postID called getPostId()
+- Added getters and setters for location called getLocation() and setLocation()
+- Changed return type and parameter type for getters and setters for image to byte[]
+- for each variable but desc, added another getter that converts each variable into a string for firebase storage
