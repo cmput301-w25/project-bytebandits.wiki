@@ -17,3 +17,5 @@
 ## UML Diagram Revisions
 - Change BufferedImage to Bitmap
 - Add UI classes
+
+### UI Classes to Add
