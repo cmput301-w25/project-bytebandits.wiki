@@ -24,3 +24,8 @@
 - CreateFragment
 - NotificationsFragment
 - ProfileFragment
+
+- MoodPostArrayAdapter
+- DetailedMoodPostFragment
+- HomepageFragment
+- postMoodFragment
