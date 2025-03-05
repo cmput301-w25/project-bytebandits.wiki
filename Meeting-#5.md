@@ -2,11 +2,11 @@
 
 # Attendance
 - [ ] Michael Tran
-- [ ] Rasheed Othman
-- [ ] Tony Yang
-- [ ] Zaid Al-Qadiri
-- [ ] Hanss Rivera 
-- [ ] Soham Limbachia
+- [x] Rasheed Othman
+- [x] Tony Yang
+- [x] Zaid Al-Qadiri
+- [x] Hanss Rivera 
+- [x] Soham Limbachia
 
 # Description
 - [ ] Discuss status of Part #3 deliverables of the project
