@@ -19,8 +19,8 @@
 - Add UI classes
 
 ### UI Classes to Add
--HomeFragment
--ExploreFragment
--CreateFragment
--NotificationsFragment
--ProfileFragment
+- HomeFragment
+- ExploreFragment
+- CreateFragment
+- NotificationsFragment
+- ProfileFragment
