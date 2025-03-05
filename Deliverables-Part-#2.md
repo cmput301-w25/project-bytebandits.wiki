@@ -79,7 +79,7 @@ TODO: Export photos (PNG) of the individual UI mock-up screen from Figma.
 ### Notifications View (US 05.02.01)
 ![Notification View](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Notification_US_05.02.01.png)
 
-### Empty Notifications 
+### Empty Notifications (US 05.02.01)
 ![Empty Notifications](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Group_25.png)
 
 ### Map View (US 06.04.01)
@@ -88,7 +88,7 @@ TODO: Export photos (PNG) of the individual UI mock-up screen from Figma.
 ### Map Mood View (US 06.02.01, US 06.03.01)
 ![Map Mood View](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page.png)
 
-### Map Group Mood View
+### Map Group Mood View (US 06.02.01, US 06.03.01)
 ![Map Group Mood View](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/ui-mock-ups/Home_Page_1.png)
 
 
