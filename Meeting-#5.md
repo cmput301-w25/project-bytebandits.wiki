@@ -27,34 +27,16 @@ Hans:
 Soham:
 
 Rasheed:
+- UML diagram
+- Wiki
+- Kanban
 
 Mike:
+- UML diagram
+- Kanban
 
-
-## UML Diagram Revisions
-- Change BufferedImage to Bitmap
+### UML Diagram Revisions
 - Add UI classes
-
-### UI Classes to Add
-- HomeFragment
-- ExploreFragment
-- CreateFragment
-- NotificationsFragment
-- ProfileFragment
-
-- MoodPostArrayAdapter
-- DetailedMoodPostFragment
-- HomepageFragment
-- postMoodFragment
-
-- StartupActivity
-- LoginFragment
-- SignupFragment
-- StartupFragment
-
-- MapFragment
-- NotificationFragment
-- MapsActivity (Google Maps)
 
 Emotion Enumeration:
 - Added Constructor
@@ -75,3 +57,24 @@ MoodPost Class:
 - Added getters and setters for location called getLocation() and setLocation()
 - Changed return type and parameter type for getters and setters for image to byte[]
 - for each variable but desc, added another getter that converts each variable into a string for firebase storage
+
+#### UI Classes to Add
+- HomeFragment
+- ExploreFragment
+- CreateFragment
+- NotificationsFragment
+- ProfileFragment
+
+- MoodPostArrayAdapter
+- DetailedMoodPostFragment
+- HomepageFragment
+- postMoodFragment
+
+- StartupActivity
+- LoginFragment
+- SignupFragment
+- StartupFragment
+
+- MapFragment
+- NotificationFragment
+- MapsActivity (Google Maps)
