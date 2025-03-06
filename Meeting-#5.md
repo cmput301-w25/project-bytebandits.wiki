@@ -16,6 +16,9 @@
 
 ### What Was Done This Week
 Tony:
+- Emotion and SocialSituation Enumeration
+- MoodPost Class
+- UI classes to display Mood posts and the ability to click them to show detailed view
 
 Zaid:
 
