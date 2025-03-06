@@ -22,7 +22,12 @@ Tony:
 
 Zaid:
 
-Hans:
+Hanss:
+- Startup activity, manages below fragments
+- Startup fragment, entry point of app
+- Login fragment and validation
+- Signup fragment and validation
+- Hooking up database for authentication
 
 Soham:
 
