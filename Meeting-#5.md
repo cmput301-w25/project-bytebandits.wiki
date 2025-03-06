@@ -9,8 +9,8 @@
 - [x] Soham Limbachia
 
 # Description
-- [ ] Discuss status of Part #3 deliverables of the project
-- [ ] TA check-in
+- [x] Discuss status of Part #3 deliverables of the project
+- [x] TA check-in
 
 # Notes
 
