@@ -52,6 +52,10 @@ Mike:
 - SignupFragment
 - StartupFragment
 
+- MapFragment
+- NotificationFragment
+- MapsActivity (Google Maps)
+
 Emotion Enumeration:
 - Added Constructor
 - Added description string variable
