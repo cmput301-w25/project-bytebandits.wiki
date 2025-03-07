@@ -69,6 +69,7 @@ MoodPost Class:
 - CreateFragment
 - NotificationsFragment
 - ProfileFragment
+- SettingsDialog
 
 - MoodPostArrayAdapter
 - DetailedMoodPostFragment
