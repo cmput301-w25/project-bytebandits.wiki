@@ -18,3 +18,6 @@ Restructured the wiki to comply with the TAs preferences.
 
 # Test Cases
 Because of the development process, fragments were built in isolation, and so were their unit tests. As a result, while combining all the fragments there were a lot of moving parts that end up causing the tests to fail. Although, the application is still functional. The unit tests were designed to test the individual implementations not the fully integrated app, and since the app works, we will update the unit tests for the overall application as part of the #4 deliverables.
+
+# JavaDocs
+We created the JavaDoc comments for all the implementations but we didn't generate them as we were getting errors and we were told during the lab session that the TAs themselves would generate them.
