@@ -15,3 +15,6 @@ Restructured the wiki to comply with the TAs preferences.
 
 # UML Diagram
 ![UML Diagram](https://github.com/cmput301-w25/project-bytebandits/blob/main/images/UML.png)
+
+# Test Cases
+Because of the development process, fragments were built in isolation, and so were their unit tests. As a result, while combining all the fragments there were a lot of moving parts that end up causing the tests to fail. Although, the application is still functional. The unit tests were designed to test the individual implementations not the fully integrated app, and since the app works, we will update the unit tests for the overall application as part of the #4 deliverables.
