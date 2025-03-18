@@ -1,1 +1,21 @@
-Project part #4 deliverables
+Temporary TODO List:
+- Restructure classes into packages
+- Decouple SessionManager from DatabaseManager
+    - addPost
+    - deletePost
+- Convert DatabaseManager to a Singleton pattern
+- DatabaseManager
+    - followUser
+    - unfollowUser
+    - searchUsers(String subString) -> ArrayList<Profile> (for the top of the homepage, part of new user stories)
+- Rename Username instances to UserID in all of codebase
+- Add Comments collection to database
+    - UUID
+    - UserID
+    - Comment (~200 char)
+- Add private or public mood event option
+    - Private means = appears on profile page only (your followers can't see if they view your profile, only you can)
+    - Public means = appears on homepage and your profile (your followers can see if they view your profile, as well as you)
+- Add offline capability
+- Ensure that all UI tests the utilize the emulator
+- GitHub Actions (CICD)
