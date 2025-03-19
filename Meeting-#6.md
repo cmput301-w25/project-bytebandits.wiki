@@ -17,3 +17,55 @@
 - [ ] TA check-in
 
 # Notes
+
+### What Was Done This Week
+Tony:
+
+Zaid:
+
+Hanss:
+
+Soham:
+
+Rasheed:
+- Android CI
+- Recfactored packages into MVC
+
+Mike:
+- Refactored DatabaseManager
+
+### What Will Be Done This Week
+Tony:
+- Adding remaining fields to add post
+- Finishing post comments
+- Add ability to add image to post
+
+Zaid:
+- Homepage filter
+- Profile page filter
+- Homepage searchbar
+    - Only users
+- Profile settings
+    - Toggle location services
+
+Hanss:
+- Cleanup startup activity UI
+- Depending on workload of Soham and notifications, might be given UI/XML responsibilities from Soham
+- Profile page searchbar
+    - Only post descriptions and states
+
+Soham:
+- Geolocation map markers
+- Notifications listview
+- Notifications accept/reject follow requests
+
+Rasheed:
+- Remake UML
+- Code integration
+- Help where help is needed
+
+Mike:
+- Offline capabilities
+- Code integration
+- Help where help is needed
+- Improve database tests and methods
