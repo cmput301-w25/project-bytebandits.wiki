@@ -30,6 +30,10 @@ Hanss:
 - Hooking up database for authentication
 
 Soham:
+- Map Fragment and Validation
+- Google maps implementation
+- Notification Fragment and Validation
+- Follow functionality
 
 Rasheed:
 - UML diagram
