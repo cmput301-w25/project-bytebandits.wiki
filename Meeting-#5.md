@@ -21,6 +21,10 @@ Tony:
 - UI classes to display Mood posts and the ability to click them to show detailed view
 
 Zaid:
+- Navbar 
+- Mood history
+- Settings dialog
+- Logout functionality 
 
 Hanss:
 - Startup activity, manages below fragments
