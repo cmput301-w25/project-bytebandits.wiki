@@ -23,8 +23,8 @@ Tony:
 Zaid:
 - Navbar 
 - Mood history
-- Settings dialog
-- Logout functionality 
+- Profile fragment and settings dialog
+- Logout
 
 Hanss:
 - Startup activity, manages below fragments
