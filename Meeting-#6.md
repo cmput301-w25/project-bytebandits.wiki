@@ -70,3 +70,4 @@ Mike:
 - Code integration
 - Help where help is needed
 - Improve database tests and methods
+- Update get post query to sort reverse chronological order
