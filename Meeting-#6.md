@@ -1,20 +1,20 @@
 **Mar 19, 2025 at 5:00PM**
 
 # Attendance
-- [ ] Michael Tran
-- [ ] Rasheed Othman
-- [ ] Tony Yang
-- [ ] Zaid Al-Qadiri
-- [ ] Hanss Rivera 
-- [ ] Soham Limbachia
+- [x] Michael Tran
+- [x] Rasheed Othman
+- [x] Tony Yang
+- [x] Zaid Al-Qadiri
+- [x] Hanss Rivera 
+- [x] Soham Limbachia
 
 # Description
-- [ ] Discuss status of Part #4 deliverables of the project
-- [ ] Discuss with Hanss - remove password reset
-- [ ] Discuss with Soham - state of geolocation functionality
-- [ ] Enforce backend functionality is complete by Friday (Mar 21)
-- [ ] Enforce frontend is complete by next Wednesday (Mar 26)
-- [ ] TA check-in
+- [x] Discuss status of Part #4 deliverables of the project
+- [x] Discuss with Hanss - remove password reset
+- [x] Discuss with Soham - state of geolocation functionality
+- [x] Enforce backend functionality is complete by Sunday (Mar 23)
+- [x] Enforce frontend is complete by next Wednesday (Mar 26)
+- [x] TA check-in
 
 # Notes
 
