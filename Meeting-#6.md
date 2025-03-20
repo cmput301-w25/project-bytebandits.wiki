@@ -47,6 +47,7 @@ Zaid:
     - Only users
 - Profile settings
     - Toggle location services
+- All filter functionality under one button
 
 Hanss:
 - Cleanup startup activity UI
