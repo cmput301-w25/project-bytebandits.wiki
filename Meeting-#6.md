@@ -63,6 +63,7 @@ Rasheed:
 - Remake UML
 - Code integration
 - Help where help is needed
+- Update issues in backlog to reflect updated user stories
 
 Mike:
 - Offline capabilities
