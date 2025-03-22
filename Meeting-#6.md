@@ -26,10 +26,14 @@ Zaid:
 Hanss:
 
 Soham:
+- Maps page
+- Map MoodPost markers added
+- Marker click pops up the post
+- Longitude and Latitude attributes replaced Location in MoodPosts
 
 Rasheed:
 - Android CI
-- Recfactored packages into MVC
+- Refactored packages into MVC
 
 Mike:
 - Refactored DatabaseManager
@@ -56,9 +60,9 @@ Hanss:
     - Only users
 
 Soham:
-- Geolocation map markers
 - Notifications listview
 - Notifications accept/reject follow requests
+- Map Finalize (in range + following users' posts, filter interface, multiple posts in single location view)
 
 Rasheed:
 - Remake UML
