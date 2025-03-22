@@ -43,8 +43,8 @@ Tony:
 Zaid:
 - Homepage filter
 - Profile page filter
-- Homepage searchbar
-    - Only users
+- Profile page searchbar
+    - Only post descriptions and states
 - Profile settings
     - Toggle location services
 - All filter functionality under one button
@@ -52,8 +52,8 @@ Zaid:
 Hanss:
 - Cleanup startup activity UI
 - Depending on workload of Soham and notifications, might be given UI/XML responsibilities from Soham
-- Profile page searchbar
-    - Only post descriptions and states
+- Homepage searchbar
+    - Only users
 
 Soham:
 - Geolocation map markers
