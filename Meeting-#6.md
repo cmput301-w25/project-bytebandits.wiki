@@ -63,6 +63,9 @@ Soham:
 - Notifications listview
 - Notifications accept/reject follow requests
 - Map Finalize (in range + following users' posts, filter interface, multiple posts in single location view)
+- Tests (UI + regular)
+- Comments
+- JavaDocs (Geolocation & notification)
 
 Rasheed:
 - Remake UML
