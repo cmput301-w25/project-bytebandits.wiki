@@ -58,6 +58,7 @@ Hanss:
 - Depending on workload of Soham and notifications, might be given UI/XML responsibilities from Soham
 - Homepage searchbar
     - Only users
+    - Implementing this will cover US 03.02.01 & US 03.03.01
 
 Soham:
 - Notifications listview
