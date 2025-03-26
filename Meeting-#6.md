@@ -27,6 +27,8 @@ Zaid:
 - Enable/Disable location services 
 
 Hanss:
+- Cleanup startup activity UI
+- Homepage searchbar implementation
 
 Soham:
 - Maps page
