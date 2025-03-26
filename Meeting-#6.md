@@ -20,6 +20,8 @@
 
 ### What Was Done This Week
 Tony:
+- Added comment class
+- Added the needed xmls for the ability to comment and view them
 
 Zaid:
 - Filter dialog
