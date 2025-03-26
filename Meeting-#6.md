@@ -22,6 +22,9 @@
 Tony:
 
 Zaid:
+- Filter dialog
+- updating posts in the home and profile fragments based on the filter option selected
+- Enable/Disable location services 
 
 Hanss:
 
