@@ -15,6 +15,12 @@
 # Notes
 
 ### What Was Done This Week
+Tony:
+- Finished adding comments to mood post
+- Added image uploading to mood posts
+- Cleaned up UI tests for main activity
+- Started UI changes for mood posts to match mockups
+
 Zaid:
 - Homepage filter started
 - Profile page filter started
